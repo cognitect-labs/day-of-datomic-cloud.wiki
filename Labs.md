@@ -24,4 +24,16 @@
 
 ## Query 
 
+1. [Import the mbrainz dataset](https://github.com/Datomic/mbrainz-importer).
+2. Try the [example queries](https://docs.datomic.com/cloud/query/query-data-reference.html).
+
+### Pull
+
+1. If you have not done so already, [import the mbrainz dataset](https://github.com/Datomic/mbrainz-importer).
+2. Try the [example pulls](https://docs.datomic.com/cloud/query/query-pull.html).
+
 ## Applications
+
+### Ions
+
+Work through the [ions tutorial](https://docs.datomic.com/cloud/ions/ions-tutorial.html).
