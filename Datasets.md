@@ -8,8 +8,6 @@ See https://github.com/Datomic/mbrainz-sample.
 
 ![Goodbooks-10k simplified schema](images/goodbooks-simplified-schema.png)
 
-<img src="images/goodbooks-simplified-schema.png" width="500">
-
 ## CourseReg
 
 ## SocialNews
