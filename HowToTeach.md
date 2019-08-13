@@ -8,7 +8,7 @@ If there is something you don't understand in the slides, and the linked docs do
 
 ## Know the datasets
 
-Make you are are familiar with the [[Datasets]] used in the examples, and that you have those datasets accessible while teaching.
+Make sure you are are familiar with the [[Datasets]] used in the examples, and that you have those datasets accessible while teaching.
 
 ## The model is the model
 
