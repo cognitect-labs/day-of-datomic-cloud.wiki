@@ -1,1 +1,2 @@
 * [getting-started-connecting](https://github.com/cognitect-labs/day-of-datomic-cloud/blob/master/doc-examples/getting-started-connecting.repl)
+* [social-news](https://github.com/cognitect-labs/day-of-datomic-cloud/blob/master/tutorial/social-news.repl)
