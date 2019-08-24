@@ -1,5 +1,5 @@
 * [[Datasets]]
 * [[Labs]]
-* [[Labs Intro]]
-* [[Labs Intermediate]]
+  * [[IntroLabs]]
+  * [[IntermediateLabs]]
 * [[HowToTeach]]
