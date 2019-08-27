@@ -1,5 +1,6 @@
 * [[Datasets]]
 * [[Labs]]
+  * [[SetUpNubank]]
   * [[IntroLabs]]
   * [[IntermediateLabs]]
 * [[HowToTeach]]
