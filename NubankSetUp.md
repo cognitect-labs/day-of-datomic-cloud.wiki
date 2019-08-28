@@ -1,6 +1,6 @@
 ## set up your AWS Config
 
-Using the provided credentials, add this to your `~/.aws/credentials`
+Using the credentials provided to you in Slack, add this to your `~/.aws/credentials`
 
 ```
 [day-of-datomic-2019]
