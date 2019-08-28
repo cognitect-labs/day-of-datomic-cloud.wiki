@@ -74,11 +74,18 @@ Either run `M-x clojure-mode` in each file, or configure your emacs to use `cloj
 
 #### Vim Fireplace
 
-* rename the files to use underscores and `.clj`
-    * e.g. `cp doc-examples/getting-started-connecting.repl doc-examples/getting_started_connecting.clj`
-* add a namespace declaration to the top of each file
+* rename the files to use underscores and `.clj`, e.g.
+```
+cp doc-examples/getting-started-connecting.repl \
+   doc-examples/getting_started_connecting.clj
+```
+
+* add a namespace declaration to the top of each file, e.g.
+
+``` clojure
+(ns getting-started-connecting)
+```
 
 #### Intellij with Cursive
 
-* rename the files to use underscores and `.clj`
-    * e.g. `cp doc-examples/getting-started-connecting.repl doc-examples/getting_started_connecting.clj`
+* rename the files to use underscores and `.clj` as above
