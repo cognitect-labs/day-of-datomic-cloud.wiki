@@ -62,7 +62,7 @@ This should download any additional dependencies and start a repl with them load
 
 ### .repl files
 
-The files for the labs are sometimes named using dashes with a file-type of `.repl`. These files contain a series of expressions to be evaluated one at a time at the REPL. They are not namespaces. We've learned that some editors are fine with this, and others are not, so ....
+The files for the labs are sometimes named using dashes with a file-type of `.repl`. These files contain a series of expressions to be evaluated one at a time at the REPL. They are not namespaces, nor should they be evaluated all at once (e.g. `eval-buffer`). We've learned that some editors are fine with this, and others are not, so ....
 
 #### emacs + cider
 
