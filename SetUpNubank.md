@@ -8,7 +8,7 @@ aws_access_key_id=<access-key-id>
 aws_secret_access_key=<secret-access-key>
 ```
 
-... and this in ~/.aws/config
+... and this in `~/.aws/config`
 
 ```
 [profile day-of-datomic-2019]
