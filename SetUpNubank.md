@@ -28,7 +28,7 @@ Next, follow https://docs.datomic.com/cloud/getting-started/connecting.html with
  :region "us-east-1"
  :system "day-of-datomic-2019"
  :endpoint "http://entry.day-of-datomic-2019.us-east-1.datomic.net:8182/"
- :creds--profile "day-of-datomic-2019"
+ :creds-profile "day-of-datomic-2019"
  :proxy-port 8182}
 ```
 
