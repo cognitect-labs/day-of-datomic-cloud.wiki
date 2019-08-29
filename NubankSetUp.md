@@ -39,6 +39,18 @@ Next, follow https://docs.datomic.com/cloud/getting-started/connecting.html with
 datomic-socks-proxy -p "day-of-datomic-2019" -r "us-east-1" "day-of-datomic-2019"
 ```
 
+* unset all of your AWS_XXX env vars
+
+```
+for v in $(env | grep AWS | awk -F'=' '{print $1}');do unset $v; done;
+```
+
+* set AWS_PROFILE
+
+```
+export AWS_PROFILE=day-of-datomic-2019
+```
+
 
 ## Set up the repo for the labs
 
@@ -59,14 +71,6 @@ This should download any additional dependencies and start a repl with them load
     * these are the same forms you may have already evaluated earlier, but we're making sure that you can connect from your editor vs a REPL running in a terminal
 
 ## Troubleshooting
-
-### AWS_XXX env vars
-
-Some people have reported conflicts with AWS env vars already set up in shells. You can unset them all using something like:
-
-```
-for v in $(env | grep AWS | awk -F'=' '{print $1}');do unset $v; done;
-```
 
 ### .repl files
 
