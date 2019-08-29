@@ -94,4 +94,5 @@ cp doc-examples/getting-started-connecting.repl \
 
 #### Intellij with Cursive
 
+* import the day-of-datomic-2019 as a deps.edn project
 * rename the files to use underscores and `.clj` as above
