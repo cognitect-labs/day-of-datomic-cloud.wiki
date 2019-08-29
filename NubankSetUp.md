@@ -16,6 +16,13 @@ region = us-east-1
 output = json
 ```
 
+Now unset all of your AWS_XXX env vars and set the AWS_PROFILE (do this in every terminal window you use):
+
+```
+for v in $(env | grep AWS | awk -F'=' '{print $1}');do unset $v; done;
+export AWS_PROFILE=day-of-datomic-2019
+```
+
 ## Follow the getting started guide
 
 Next, follow https://docs.datomic.com/cloud/getting-started/connecting.html with the following exceptions/considerations:
@@ -38,19 +45,6 @@ Next, follow https://docs.datomic.com/cloud/getting-started/connecting.html with
 ```
 datomic-socks-proxy -p "day-of-datomic-2019" -r "us-east-1" "day-of-datomic-2019"
 ```
-
-* unset all of your AWS_XXX env vars
-
-```
-for v in $(env | grep AWS | awk -F'=' '{print $1}');do unset $v; done;
-```
-
-* set AWS_PROFILE
-
-```
-export AWS_PROFILE=day-of-datomic-2019
-```
-
 
 ## Set up the repo for the labs
 
