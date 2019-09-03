@@ -23,6 +23,16 @@ for v in $(env | grep AWS | awk -F'=' '{print $1}');do unset $v; done;
 export AWS_PROFILE=day-of-datomic-2019
 ```
 
+## Set up the repo for the labs
+
+```
+git clone git@github.com:cognitect-labs/day-of-datomic-cloud.git
+cd day-of-datomic-cloud
+cp config.edn.example config.edn
+clj
+```
+
+This should download any additional dependencies and start a repl with them loaded.
 ## Follow the getting started guide
 
 Next, follow https://docs.datomic.com/cloud/getting-started/connecting.html with the following exceptions/considerations:
@@ -45,17 +55,6 @@ Next, follow https://docs.datomic.com/cloud/getting-started/connecting.html with
 ```
 datomic-socks-proxy -p "day-of-datomic-2019" -r "us-east-1" "day-of-datomic-2019"
 ```
-
-## Set up the repo for the labs
-
-```
-git clone git@github.com:cognitect-labs/day-of-datomic-cloud.git
-cd day-of-datomic-cloud
-cp config.edn.example config.edn
-clj
-```
-
-This should download any additional dependencies and start a repl with them loaded.
 
 ## Access a REPL from your editor/dev env
 
