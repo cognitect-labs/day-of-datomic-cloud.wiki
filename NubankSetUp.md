@@ -2,6 +2,8 @@
 
 Using the credentials provided to you in Slack, add this to your `~/.aws/credentials`
 
+**NOTE: these are not your Nubank AWS credentials**
+
 ```
 [day-of-datomic-2019]
 aws_access_key_id=<access-key-id>
