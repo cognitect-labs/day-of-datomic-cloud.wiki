@@ -5,7 +5,7 @@ Using the credentials provided to you in Slack, add this to your `~/.aws/credent
 **NOTE: these are not your own AWS credentials**
 
 ```
-[day-of-datomic-2019]
+[day-of-datomic-sl-2019]
 aws_access_key_id=<access-key-id>
 aws_secret_access_key=<secret-access-key>
 ```
@@ -13,7 +13,7 @@ aws_secret_access_key=<secret-access-key>
 ... and this in `~/.aws/config`
 
 ```
-[profile day-of-datomic-2019]
+[profile day-of-datomic-sl-2019]
 region = us-east-1
 output = json
 ```
@@ -45,9 +45,9 @@ Next, follow https://docs.datomic.com/cloud/getting-started/connecting.html with
 ```
 {:server-type :cloud
  :region "us-east-1"
- :system "day-of-datomic-2019"
- :endpoint "http://entry.day-of-datomic-2019.us-east-1.datomic.net:8182/"
- :creds-profile "day-of-datomic-2019"
+ :system "day-of-datomic-sl-2019"
+ :endpoint "http://entry.day-of-datomic-sl-2019.us-east-1.datomic.net:8182/"
+ :creds-profile "day-of-datomic-sl-2019"
  :proxy-port 8182}
 ```
 
@@ -55,7 +55,7 @@ Next, follow https://docs.datomic.com/cloud/getting-started/connecting.html with
 * use this command to start the SOCKS proxy:
 
 ```
-datomic-socks-proxy -p "day-of-datomic-2019" -r "us-east-1" "day-of-datomic-2019"
+datomic-socks-proxy -p "day-of-datomic-sl-2019" -r "us-east-1" "day-of-datomic-sl-2019"
 ```
 
 ## Access a REPL from your editor/dev env
@@ -97,5 +97,5 @@ cp doc-examples/getting-started-connecting.repl \
 
 #### Intellij with Cursive
 
-* import the day-of-datomic-2019 as a deps.edn project
+* import the day-of-datomic as a deps.edn project
 * rename the files to use underscores and `.clj` as above
