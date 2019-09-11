@@ -71,6 +71,8 @@ datomic-socks-proxy -p "day-of-datomic-2019" -r "us-east-1" "day-of-datomic-2019
 
 The files for the labs are sometimes named using dashes with a file-type of `.repl`. These files contain a series of expressions to be evaluated one at a time at the REPL. They are not namespaces, nor should they be evaluated all at once (e.g. `eval-buffer`). We've learned that some editors are fine with this, and others are not, so ....
 
+If your environment (or habits) tend toward automatically defaulting to evaluating the entire file, you may want to wrap the entire contents of the .repl files in a `(comment ... )`
+
 #### emacs + cider
 
 Either run `M-x clojure-mode` in each file, or configure your emacs to use `clojure-mode` for all `.repl` files by adding this to your `init.el`:
