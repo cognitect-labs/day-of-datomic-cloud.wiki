@@ -22,7 +22,7 @@ Now unset all of your AWS_XXX env vars and set the AWS_PROFILE (do this in every
 
 ```
 for v in $(env | grep AWS | awk -F'=' '{print $1}');do unset $v; done;
-export AWS_PROFILE=day-of-datomic-2019
+export AWS_PROFILE=day-of-datomic-sl-2019
 ```
 
 ## Set up the repo for the labs
