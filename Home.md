@@ -1,5 +1,6 @@
 * [[Datasets]]
 * [[Labs]]
+    * [[ClojureConjTrainingSetUp]]
     * [[NubankSetUp]]
     * [[IntroLabs]]
     * [[IntermediateLabs]]
