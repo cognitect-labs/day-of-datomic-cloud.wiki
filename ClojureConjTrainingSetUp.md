@@ -1,6 +1,6 @@
 ## set up your AWS Config
 
-Credentials will be provided to you in the training Slack channel.
+Trainees will be working with a Datomic Cloud system that has already been set up by Cognitect. Credentials will be provided to you in the training Slack channel.
 
 Using the credentials provided to you in Slack, add this to your `~/.aws/credentials`
 
